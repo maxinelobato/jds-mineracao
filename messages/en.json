@@ -1,0 +1,58 @@
+{
+    "nav": {
+        "home": "Home",
+        "aboutUs": "About Us",
+        "purpose": "Purpose",
+        "commitments": "Commitments",
+        "leadership": "Leadership",
+        "transparency": "Transparency",
+        "whatWeDo": "What We Do",
+        "mining": "Mining",
+        "energy": "Energy",
+        "logistics": "Logistics",
+        "baseMetals": "Base Metals",
+        "whereWeAre": "Where We Are",
+        "investors": "Investors",
+        "knowOurCompany": "Know Our Company",
+        "corporateGovernance": "Corporate Governance",
+        "marketInfo": "Market Information",
+        "contacts": "Contacts",
+        "suppliers": "Suppliers",
+        "iAmSupplier": "I Am a Supplier",
+        "becomeSupplier": "Become a Supplier",
+        "shareProgram": "Share Program"
+    },
+    "home": {
+        "hero": {
+            "slide1": {
+                "title": "Mining with Responsibility",
+                "description": "Transforming natural resources into sustainable development for Brazil",
+                "cta": "Know our story"
+            },
+            "slide2": {
+                "title": "Operational Excellence",
+                "description": "Cutting-edge technology and innovative processes in mineral extraction",
+                "cta": "Our operations"
+            },
+            "slide3": {
+                "title": "Commitment to the Future",
+                "description": "Investing in clean energy and sustainable practices",
+                "cta": "Sustainability"
+            }
+        },
+        "about": {
+            "title": "JDS Mining LTDA",
+            "subtitle": "A Brazilian company with a global vision",
+            "description": "With decades of experience, we are a reference in sustainable mining and technological innovation in the Brazilian mineral sector.",
+            "cta": "Learn more"
+        }
+    },
+    "footer": {
+        "about": "About JDS",
+        "description": "JDS Mining LTDA - Transforming resources into sustainable development",
+        "followUs": "Follow us",
+        "allRightsReserved": "All rights reserved",
+        "privacyPolicy": "Privacy Policy",
+        "terms": "Terms of Use"
+    }
+}

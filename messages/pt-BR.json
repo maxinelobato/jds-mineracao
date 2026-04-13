@@ -1,0 +1,58 @@
+{
+    "nav": {
+        "home": "Início",
+        "aboutUs": "Quem Somos",
+        "purpose": "Propósito",
+        "commitments": "Compromissos",
+        "leadership": "Liderança",
+        "transparency": "Transparência",
+        "whatWeDo": "O que fazemos",
+        "mining": "Mineração",
+        "energy": "Energia",
+        "logistics": "Logística",
+        "baseMetals": "Metais Básicos",
+        "whereWeAre": "Onde estamos",
+        "investors": "Investidores",
+        "knowOurCompany": "Conheça nossa empresa",
+        "corporateGovernance": "Governança Corporativa",
+        "marketInfo": "Informações para o mercado",
+        "contacts": "Contatos",
+        "suppliers": "Fornecedores",
+        "iAmSupplier": "Sou um fornecedor",
+        "becomeSupplier": "Seja um fornecedor",
+        "shareProgram": "Programa Partilhar"
+    },
+    "home": {
+        "hero": {
+            "slide1": {
+                "title": "Mineração com Responsabilidade",
+                "description": "Transformando recursos naturais em desenvolvimento sustentável para o Brasil",
+                "cta": "Conheça nossa história"
+            },
+            "slide2": {
+                "title": "Excelência em Operação",
+                "description": "Tecnologia de ponta e processos inovadores na extração mineral",
+                "cta": "Nossas operações"
+            },
+            "slide3": {
+                "title": "Compromisso com o Futuro",
+                "description": "Investindo em energia limpa e práticas sustentáveis",
+                "cta": "Sustentabilidade"
+            }
+        },
+        "about": {
+            "title": "Mineração JDS LTDA",
+            "subtitle": "Uma empresa brasileira com visão global",
+            "description": "Com décadas de experiência, somos referência em mineração sustentável e inovação tecnológica no setor mineral brasileiro.",
+            "cta": "Saiba mais"
+        }
+    },
+    "footer": {
+        "about": "Sobre a JDS",
+        "description": "Mineração JDS LTDA - Transformando recursos em desenvolvimento sustentável",
+        "followUs": "Siga-nos",
+        "allRightsReserved": "Todos os direitos reservados",
+        "privacyPolicy": "Política de Privacidade",
+        "terms": "Termos de Uso"
+    }
+}
